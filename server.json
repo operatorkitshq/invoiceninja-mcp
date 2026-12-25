@@ -7,12 +7,12 @@
     "url": "https://github.com/operatorkitshq/invoiceninja-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/operatorkitshq/invoiceninja-mcp/releases/download/v1.0.0/invoiceninja-mcp.mcpb",
-      "fileSha256": "54a2ef15bc00b718f336ebf9a56ff862d64430a6e737e8a1751a35c9bb82f2b0",
+      "identifier": "https://github.com/operatorkitshq/invoiceninja-mcp/releases/download/v1.0.1/invoiceninja-mcp.mcpb",
+      "fileSha256": "f366f8e7323418ef2218b8f513a4fa4484e4d7e114173c8cd6bd8a341e5cac11",
       "transport": {
         "type": "stdio"
       },

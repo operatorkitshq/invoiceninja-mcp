@@ -1,6 +1,6 @@
 {
   "name": "invoiceninja-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for Invoice Ninja: clients, invoices, quotes, payments, receivables aging and overdue reminders from Claude or any MCP client.",
   "main": "dist/index.js",
   "scripts": {

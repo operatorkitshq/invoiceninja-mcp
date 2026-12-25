@@ -2,7 +2,7 @@
   "manifest_version": "0.3",
   "name": "invoiceninja-mcp",
   "display_name": "Invoice Ninja",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Clients, invoices, quotes, payments, receivables aging and overdue reminders from Invoice Ninja v5.",
   "long_description": "Run your invoicing from Claude. Read tools are free; Pro tools (create and send invoices and quotes, record payments, aging report, revenue summary, bulk reminders) need an Operator Kits licence key.",
   "author": {

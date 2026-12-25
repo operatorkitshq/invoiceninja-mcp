@@ -84,6 +84,6 @@ export function pick<T extends Record<string, any>>(o: T, keys: string[]): Parti
   return r as Partial<T>;
 }
 
-export const today = () => new Date().toISOString().slice(0, 10);
+export const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
 export const daysBetween = (a: string, b: string) => Math.floor((Date.parse(b) - Date.parse(a)) / 86400000);
 export const round2 = (n: number) => Math.round(n * 100) / 100;
