@@ -1,0 +1,44 @@
+{
+  "name": "invoiceninja-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Invoice Ninja: clients, invoices, quotes, payments, receivables aging and overdue reminders from Claude or any MCP client.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc --noEmit -p . && node build.mjs",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "invoice-ninja",
+    "invoiceninja",
+    "claude",
+    "model-context-protocol",
+    "invoicing"
+  ],
+  "author": "Operator Kits",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.1.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "bin": {
+    "invoiceninja-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/operatorkitshq/invoiceninja-mcp"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "mcpName": "io.github.operatorkitshq/invoiceninja-mcp"
+}

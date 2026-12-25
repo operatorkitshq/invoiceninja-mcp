@@ -1,0 +1,40 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.operatorkitshq/invoiceninja-mcp",
+  "title": "Invoice Ninja",
+  "description": "Invoice Ninja v5: clients, invoices, quotes, payments, aging report, overdue reminders.",
+  "repository": {
+    "url": "https://github.com/operatorkitshq/invoiceninja-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/operatorkitshq/invoiceninja-mcp/releases/download/v1.0.0/invoiceninja-mcp.mcpb",
+      "fileSha256": "54a2ef15bc00b718f336ebf9a56ff862d64430a6e737e8a1751a35c9bb82f2b0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "INVOICENINJA_URL",
+          "description": "https://invoicing.co or your self-hosted URL",
+          "isRequired": true
+        },
+        {
+          "name": "INVOICENINJA_TOKEN",
+          "description": "Invoice Ninja API token",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "OPERATORKITS_LICENSE_KEY",
+          "description": "Pro licence key (optional)",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

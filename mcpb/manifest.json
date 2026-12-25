@@ -1,0 +1,81 @@
+{
+  "manifest_version": "0.3",
+  "name": "invoiceninja-mcp",
+  "display_name": "Invoice Ninja",
+  "version": "1.0.0",
+  "description": "Clients, invoices, quotes, payments, receivables aging and overdue reminders from Invoice Ninja v5.",
+  "long_description": "Run your invoicing from Claude. Read tools are free; Pro tools (create and send invoices and quotes, record payments, aging report, revenue summary, bulk reminders) need an Operator Kits licence key.",
+  "author": {
+    "name": "Operator Kits",
+    "url": "https://github.com/operatorkitshq"
+  },
+  "homepage": "https://github.com/operatorkitshq/invoiceninja-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/operatorkitshq/invoiceninja-mcp"
+  },
+  "support": "https://github.com/operatorkitshq/invoiceninja-mcp/issues",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "invoicing",
+    "invoice ninja",
+    "accounting",
+    "billing"
+  ],
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/server/index.js"
+      ],
+      "env": {
+        "INVOICENINJA_URL": "${user_config.url}",
+        "INVOICENINJA_TOKEN": "${user_config.token}",
+        "OPERATORKITS_LICENSE_KEY": "${user_config.licence_key}",
+        "INVOICENINJA_READ_ONLY": "${user_config.read_only}"
+      }
+    }
+  },
+  "user_config": {
+    "url": {
+      "type": "string",
+      "title": "Invoice Ninja URL",
+      "description": "https://invoicing.co for the cloud, or your self-hosted URL",
+      "default": "https://invoicing.co",
+      "required": true
+    },
+    "token": {
+      "type": "string",
+      "title": "API token",
+      "description": "Settings > Account Management > Integrations > API Tokens",
+      "sensitive": true,
+      "required": true
+    },
+    "licence_key": {
+      "type": "string",
+      "title": "Pro licence key (optional)",
+      "description": "Unlocks Pro tools. Get one at https://buy.polar.sh/polar_cl_dhbjCPxoEXdJ7JkxoEhczLroKMltDIeiGSqyU1f74D8",
+      "sensitive": true,
+      "required": false
+    },
+    "read_only": {
+      "type": "boolean",
+      "title": "Read-only mode",
+      "description": "Hide every tool that changes data",
+      "default": false,
+      "required": false
+    }
+  },
+  "compatibility": {
+    "platforms": [
+      "darwin",
+      "win32",
+      "linux"
+    ],
+    "runtimes": {
+      "node": ">=20.0.0"
+    }
+  }
+}
